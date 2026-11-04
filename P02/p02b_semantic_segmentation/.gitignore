@@ -1,0 +1,9 @@
+data
+.vscode
+.venv
+.*_cache
+__pycache__
+/.ipynb*
+/memoria    
+/results
+/splits

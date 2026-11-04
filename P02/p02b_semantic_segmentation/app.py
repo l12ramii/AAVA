@@ -21,7 +21,20 @@ def build_app(checkpoint, device="cpu"):
             overlay = gr.Image(type="pil", label="Superposición")
         slider = gr.ImageSlider(label="Original / resultado", type="pil")
         # TODO T6_APP: Conecta button.click a PetCut con los cuatro inputs y outputs; maneja imagen None con gr.Error.
-        raise NotImplementedError("T6_APP: Conecta button.click a PetCut con los cuatro inputs y outputs; maneja imagen None con gr.Error.")
+        # foto PIL/None, efecto str, color hexadecimal str, radio numérico.
+        # máscara PIL 0/255, overlay PIL, resultado PIL, pareja (original,resultado)
+        # conecta photo/effect/color/blur a mask/overlay/edited/slider.
+
+        def onClick(photo, effect, color, blur):
+            if photo is None:
+                raise gr.Error("Debes introducir una imagen para empezar.")
+            return petcut(photo, effect, color, blur)
+
+        button.click(
+            fn=onClick,
+            inputs=[photo, effect, color, blur],
+            outputs=[mask, overlay,edited, slider]
+        )
     return demo
 
 

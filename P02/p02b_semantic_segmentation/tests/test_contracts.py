@@ -105,6 +105,27 @@ def test_stopping_contract_purity():
     assert should_stop([], settings) == (False, "")
 
 
+def test_stopping_continue_and_stop():
+    settings = json.loads(Path("stopping.json").read_text(encoding="utf-8"))
+    # Caso 1: Continuar mientras la pérdida mejore
+    history_improving = [
+        {"epoch": i, "train": {"loss": 1.0 - i * 0.01, "miou": 0.5},
+         "val": {"loss": 1.0 - i * 0.01, "miou": 0.5}, "seconds": 1.0}
+        for i in range(10)
+    ]
+    stop, reason = should_stop(history_improving, settings)
+    assert stop is False and reason == ""
+
+    # Caso 2: Parar cuando la pérdida se estanca más de 'patience' épocas
+    history_stagnant = [
+        {"epoch": i, "train": {"loss": 0.5, "miou": 0.5},
+         "val": {"loss": 0.5, "miou": 0.5}, "seconds": 1.0}
+        for i in range(10)
+    ]
+    stop, reason = should_stop(history_stagnant, settings)
+    assert stop is True and len(reason) > 0
+
+
 def test_resume_rng_and_atomic_file(tmp_path):
     seed_everything(2026)
     generator = torch.Generator().manual_seed(2026)

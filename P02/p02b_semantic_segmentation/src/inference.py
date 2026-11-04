@@ -10,7 +10,18 @@ from .engine import load_checkpoint
 def predict_mask(model, image, size=128, device="cpu"):
     """Devuelve uint8 H×W (0/1) al tamaño original. Orientar EXIF antes de llamar."""
     # TODO T5_INFERENCE: Usa image_tensor, batch, dispositivo, eval, logits al tamaño original y argmax -> numpy uint8.
-    raise NotImplementedError("T5_INFERENCE: Usa image_tensor, batch, dispositivo, eval, logits al tamaño original y argmax -> numpy uint8.")
+    model.eval()
+    model.to(device)
+    x = image_tensor(image=image, size=size).unsqueeze(0).to(device=device)
+    logits = model(x)
+    # bilinear de logits al tamaño original (image.height,image.width) con align_corners=False
+    logits_up = F.interpolate(
+        logits, size=(image.height, image.width), mode="bilinear", align_corners=False
+    )
+    # después argmax por canales.
+    mask = torch.argmax(logits_up, dim=1)
+    mask = mask[0].cpu().numpy().astype(np.uint8)
+    return mask
 
 
 @torch.inference_mode()
@@ -19,7 +30,15 @@ def predict_mask_labels(model, image, size=128, device="cpu"):
     Devuelve numpy uint8 HxW original con valores 0/1; no interpola logits.
     """
     # TODO T5_LABELS: Implementa inferencia argmax y resize nearest de etiquetas según el contrato.
-    raise NotImplementedError("T5_LABELS: Implementa inferencia argmax y resize nearest de etiquetas según el contrato.")
+    model.eval()
+    model.to(device)
+    x = image_tensor(image=image, size=size).unsqueeze(0).to(device=device)
+    logits = model(x)
+    labels = torch.argmax(logits, dim=1, keepdim=True).float()
+    labels_up = F.interpolate(labels, size=(image.height, image.width), mode="nearest-exact")
+    # después argmax por canales.
+    mask = labels_up[0,0].cpu().numpy().astype(np.uint8)
+    return mask
 
 
 def apply_effect(image, mask, effect, color="#86b6d8", blur=12):
@@ -54,5 +73,7 @@ class PetCut:
         image = ImageOps.exif_transpose(image).convert("RGB")
         mask = predict_mask(self.model, image, self.size, self.device)
         result = apply_effect(image, mask, effect, color, blur)
-        overlay = Image.blend(image, apply_effect(image, mask, "Fondo de color", "#ff7f50"), 0.45)
+        overlay = Image.blend(
+            image, apply_effect(image, mask, "Fondo de color", "#ff7f50"), 0.45
+        )
         return Image.fromarray(mask * 255), overlay, result, (image, result)

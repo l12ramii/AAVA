@@ -1,6 +1,7 @@
 {
-  "description": "REFERENCIA DOCENTE: al menos 5 épocas; parar tras 3 sin mejora de mIoU val superior a 0.002. El alumno debe proponer y justificar su propia regla.",
+  "description": "Parada temprana si la pérdida de validación no disminuye al menos 1e-5 durante 5 épocas consecutivas.",
+  "patience": 5,
+  "min_delta": 1e-5,
   "min_epochs": 5,
-  "patience": 3,
-  "min_delta": 0.002
+  "monitor": "val"
 }
