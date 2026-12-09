@@ -1,0 +1,63 @@
+{
+  "split": "test",
+  "fmr_target": 0.01,
+  "features": "/home/aramos03/Escritorio/AAVA/P03/features/dinov2_vits14_224.pt",
+  "extractor": {
+    "backbone": "dinov2_vits14",
+    "size": 224,
+    "crop_box": [
+      62,
+      70,
+      187,
+      195
+    ],
+    "pretrained": true,
+    "dim": 384,
+    "device": "cuda",
+    "torch": "2.7.1+cu126",
+    "torchvision": "0.22.1+cu126",
+    "seconds": 35.21540971499962
+  },
+  "models": [
+    {
+      "modelo": "extractor",
+      "particion": "test",
+      "tau": 0.47384345531463623,
+      "FMR": 0.007687555457301285,
+      "FNMR": 0.746677091477717,
+      "rango1": 0.19248826291079812,
+      "pares_misma": 2558,
+      "pares_distintas": 660418,
+      "galeria": 300,
+      "probes": 852
+    },
+    {
+      "modelo": "triplet",
+      "particion": "test",
+      "tau": 0.6896443963050842,
+      "FMR": 0.00956666838275153,
+      "FNMR": 0.516419077404222,
+      "rango1": 0.2676056338028169,
+      "pares_misma": 2558,
+      "pares_distintas": 660418,
+      "galeria": 300,
+      "probes": 852
+    },
+    {
+      "modelo": "arcface",
+      "particion": "test",
+      "tau": 0.33854928612709045,
+      "FMR": 0.01034344914887238,
+      "FNMR": 0.5347928068803753,
+      "rango1": 0.29577464788732394,
+      "pares_misma": 2558,
+      "pares_distintas": 660418,
+      "galeria": 300,
+      "probes": 852
+    }
+  ],
+  "checkpoints": {
+    "triplet": "/home/aramos03/Escritorio/AAVA/P03/results/triplet/best.pt",
+    "arcface": "/home/aramos03/Escritorio/AAVA/P03/results/arcface/best.pt"
+  }
+}

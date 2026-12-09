@@ -1,0 +1,674 @@
+{
+  "version": 1,
+  "clases": [
+    "bend",
+    "jack",
+    "jump",
+    "pjump",
+    "run",
+    "walk",
+    "wave1",
+    "wave2"
+  ],
+  "personas": {
+    "train": [
+      "daria",
+      "denis",
+      "eli",
+      "ido",
+      "ira"
+    ],
+    "val": [
+      "lena",
+      "lyova"
+    ],
+    "test": [
+      "moshe",
+      "shahar"
+    ]
+  },
+  "fuentes": [
+    {
+      "clase": "bend",
+      "url": "https://www.wisdom.weizmann.ac.il/~vision/VideoAnalysis/Demos/SpaceTimeActions/DB/bend.zip",
+      "bytes": 36569471,
+      "sha256": "d05d52559a7074492f5b47d2846e86843393eb14633a9899a4aa98ab6430565a"
+    },
+    {
+      "clase": "jack",
+      "url": "https://www.wisdom.weizmann.ac.il/~vision/VideoAnalysis/Demos/SpaceTimeActions/DB/jack.zip",
+      "bytes": 42468832,
+      "sha256": "1da7e81a773b934c712430af160be44501fd84bdb1a19c230c97c289de160702"
+    },
+    {
+      "clase": "jump",
+      "url": "https://www.wisdom.weizmann.ac.il/~vision/VideoAnalysis/Demos/SpaceTimeActions/DB/jump.zip",
+      "bytes": 26280389,
+      "sha256": "a5d62985c16809b5c7ebb3f05ca76d7fa0a46b76620500d8b6eaa552c094a21a"
+    },
+    {
+      "clase": "pjump",
+      "url": "https://www.wisdom.weizmann.ac.il/~vision/VideoAnalysis/Demos/SpaceTimeActions/DB/pjump.zip",
+      "bytes": 31035069,
+      "sha256": "e930b040ebf5eea73733264b717599f7223db6a783f3ba251acfbc60a678029e"
+    },
+    {
+      "clase": "run",
+      "url": "https://www.wisdom.weizmann.ac.il/~vision/VideoAnalysis/Demos/SpaceTimeActions/DB/run.zip",
+      "bytes": 30591544,
+      "sha256": "6c5ba8b985f85d7620f96eabb8b804eb6e24a9f13f61f4d2c5141a271a0c6d7e"
+    },
+    {
+      "clase": "walk",
+      "url": "https://www.wisdom.weizmann.ac.il/~vision/VideoAnalysis/Demos/SpaceTimeActions/DB/walk.zip",
+      "bytes": 51996002,
+      "sha256": "505c96b1a59946773401a9172bbce214d468d9fc5688c361b4e81120dd9a0705"
+    },
+    {
+      "clase": "wave1",
+      "url": "https://www.wisdom.weizmann.ac.il/~vision/VideoAnalysis/Demos/SpaceTimeActions/DB/wave1.zip",
+      "bytes": 37395319,
+      "sha256": "d3304e166ea327da3861fb3e23960af1766e30ba669c1730dd4661d63b64600c"
+    },
+    {
+      "clase": "wave2",
+      "url": "https://www.wisdom.weizmann.ac.il/~vision/VideoAnalysis/Demos/SpaceTimeActions/DB/wave2.zip",
+      "bytes": 36137271,
+      "sha256": "f824c5150cfb728e8289e08b8d24219819795405e82bcc1311b0dfa98f97b60d"
+    }
+  ],
+  "videos": [
+    {
+      "id": "daria_bend",
+      "archivo": "videos/daria_bend.avi",
+      "persona": "daria",
+      "clase": "bend",
+      "split": "train",
+      "sha256": "295df3ea8af900106d4a8dfc454689e898b35a7e9204ec69aeaace1fd251b57e"
+    },
+    {
+      "id": "denis_bend",
+      "archivo": "videos/denis_bend.avi",
+      "persona": "denis",
+      "clase": "bend",
+      "split": "train",
+      "sha256": "bffb15239c760f3927e3b3dbebd6877112874fb62c8a1fb484f40bac99c0b8c3"
+    },
+    {
+      "id": "eli_bend",
+      "archivo": "videos/eli_bend.avi",
+      "persona": "eli",
+      "clase": "bend",
+      "split": "train",
+      "sha256": "69a86d02f9a0d6e26b8bfbb6af01ca0cfdd6bb8297e13307f00cb260d2815902"
+    },
+    {
+      "id": "ido_bend",
+      "archivo": "videos/ido_bend.avi",
+      "persona": "ido",
+      "clase": "bend",
+      "split": "train",
+      "sha256": "8e4ccc2751a8602d0938b3f6f8b9e7a3129602a067629c2ef726a5b02d9cb068"
+    },
+    {
+      "id": "ira_bend",
+      "archivo": "videos/ira_bend.avi",
+      "persona": "ira",
+      "clase": "bend",
+      "split": "train",
+      "sha256": "dae1e8acd3c880d2831c11b2fd1fc1d6d5a60f9cde8311b4dc7267e475b872b4"
+    },
+    {
+      "id": "lena_bend",
+      "archivo": "videos/lena_bend.avi",
+      "persona": "lena",
+      "clase": "bend",
+      "split": "val",
+      "sha256": "9af00ea566ae4b35364a4e9b2d4d83d08853cbcea41fe04fc47fb404dd51e94b"
+    },
+    {
+      "id": "lyova_bend",
+      "archivo": "videos/lyova_bend.avi",
+      "persona": "lyova",
+      "clase": "bend",
+      "split": "val",
+      "sha256": "91f7e55dd6f4fd12d1d2c51f17a24928d6dbea3c19ae682d040bbd0f48120bb4"
+    },
+    {
+      "id": "moshe_bend",
+      "archivo": "videos/moshe_bend.avi",
+      "persona": "moshe",
+      "clase": "bend",
+      "split": "test",
+      "sha256": "5b315d5e8d60f3995fde6792049b1f6cc540d616eca65b23a31d2b3a88f73a43"
+    },
+    {
+      "id": "shahar_bend",
+      "archivo": "videos/shahar_bend.avi",
+      "persona": "shahar",
+      "clase": "bend",
+      "split": "test",
+      "sha256": "133d428df97e25894b0f98a821c96925559f98d5fc377098313b45f706f52340"
+    },
+    {
+      "id": "daria_jack",
+      "archivo": "videos/daria_jack.avi",
+      "persona": "daria",
+      "clase": "jack",
+      "split": "train",
+      "sha256": "3106d7270c12275b15a91d99dfa9d0d0c3971af84d2c2b39b585041324cd577b"
+    },
+    {
+      "id": "denis_jack",
+      "archivo": "videos/denis_jack.avi",
+      "persona": "denis",
+      "clase": "jack",
+      "split": "train",
+      "sha256": "6ed6c8008ae55edcddc2bce946c230a6da95fa82017cc901a6c9dbbca353c0fd"
+    },
+    {
+      "id": "eli_jack",
+      "archivo": "videos/eli_jack.avi",
+      "persona": "eli",
+      "clase": "jack",
+      "split": "train",
+      "sha256": "a64effd74768483d145078edddc0f7d5c617451f64aeb8442cef12e54b00119d"
+    },
+    {
+      "id": "ido_jack",
+      "archivo": "videos/ido_jack.avi",
+      "persona": "ido",
+      "clase": "jack",
+      "split": "train",
+      "sha256": "5572a99bf3e41ff127ed689b24e52b2cbe2257ac90f681191645ace7491bfb1f"
+    },
+    {
+      "id": "ira_jack",
+      "archivo": "videos/ira_jack.avi",
+      "persona": "ira",
+      "clase": "jack",
+      "split": "train",
+      "sha256": "b2a681e58495306a9d39662383363c3d8fd914f745934a1c6a2a525655d487de"
+    },
+    {
+      "id": "lena_jack",
+      "archivo": "videos/lena_jack.avi",
+      "persona": "lena",
+      "clase": "jack",
+      "split": "val",
+      "sha256": "3c46f48a369636caae001e38258617d19e5e07972a148d27dd482f6b1a5bc8d9"
+    },
+    {
+      "id": "lyova_jack",
+      "archivo": "videos/lyova_jack.avi",
+      "persona": "lyova",
+      "clase": "jack",
+      "split": "val",
+      "sha256": "a23f60e40a5f5285565bf0ef4b97464098ed5caafef4578c3adb28ea17232180"
+    },
+    {
+      "id": "moshe_jack",
+      "archivo": "videos/moshe_jack.avi",
+      "persona": "moshe",
+      "clase": "jack",
+      "split": "test",
+      "sha256": "cdce46935e35c40adca9a4eed1d7c656d14fbe10d997adf0be16c6a820553844"
+    },
+    {
+      "id": "shahar_jack",
+      "archivo": "videos/shahar_jack.avi",
+      "persona": "shahar",
+      "clase": "jack",
+      "split": "test",
+      "sha256": "bb54e6b5b15c7127a9f86ca10b58638868913827e2170f02f1ee27281bf8638b"
+    },
+    {
+      "id": "daria_jump",
+      "archivo": "videos/daria_jump.avi",
+      "persona": "daria",
+      "clase": "jump",
+      "split": "train",
+      "sha256": "32c74a6032b70dbd9e21527f0a9af051a7d4768d340a5773282b660ca781d7ad"
+    },
+    {
+      "id": "denis_jump",
+      "archivo": "videos/denis_jump.avi",
+      "persona": "denis",
+      "clase": "jump",
+      "split": "train",
+      "sha256": "18eaa4ca1b1fd525498d2e04a14ec6a1bb1a56af82a1dd9aaeee17a9dfd7a33d"
+    },
+    {
+      "id": "eli_jump",
+      "archivo": "videos/eli_jump.avi",
+      "persona": "eli",
+      "clase": "jump",
+      "split": "train",
+      "sha256": "ff4b9fa3d11b02fb55de04cca8f153ed3727d49676a58d5ce49cf497fcf50754"
+    },
+    {
+      "id": "ido_jump",
+      "archivo": "videos/ido_jump.avi",
+      "persona": "ido",
+      "clase": "jump",
+      "split": "train",
+      "sha256": "9a247866353f795d3101b58368ae195b173da2d803a7c1eec6295f11775bceed"
+    },
+    {
+      "id": "ira_jump",
+      "archivo": "videos/ira_jump.avi",
+      "persona": "ira",
+      "clase": "jump",
+      "split": "train",
+      "sha256": "a0e6d523badcc2a33c42d360676fd89a38be4e5855083bb79c1c05940def0572"
+    },
+    {
+      "id": "lena_jump",
+      "archivo": "videos/lena_jump.avi",
+      "persona": "lena",
+      "clase": "jump",
+      "split": "val",
+      "sha256": "f20cffc66117c852b58de3d700ad4d8cab0e3f8e50b8e3a7cbc4501916eb3d64"
+    },
+    {
+      "id": "lyova_jump",
+      "archivo": "videos/lyova_jump.avi",
+      "persona": "lyova",
+      "clase": "jump",
+      "split": "val",
+      "sha256": "ee33d1003301d2e3063aefff03667976dcd1a274866c5e720a7d00d60dd4639b"
+    },
+    {
+      "id": "moshe_jump",
+      "archivo": "videos/moshe_jump.avi",
+      "persona": "moshe",
+      "clase": "jump",
+      "split": "test",
+      "sha256": "50a5e8ba84534b149e918f9116dec21905b5755b63ca6402f9b63128e772c71f"
+    },
+    {
+      "id": "shahar_jump",
+      "archivo": "videos/shahar_jump.avi",
+      "persona": "shahar",
+      "clase": "jump",
+      "split": "test",
+      "sha256": "d3341389f7a8d6db1c1c9aeffc23555a63b6fd44d5aa9f182b2351d520812635"
+    },
+    {
+      "id": "daria_pjump",
+      "archivo": "videos/daria_pjump.avi",
+      "persona": "daria",
+      "clase": "pjump",
+      "split": "train",
+      "sha256": "d16d4e13672c182703b4646db47f880e25f97ac85f2a0b346eee14d19b468c71"
+    },
+    {
+      "id": "denis_pjump",
+      "archivo": "videos/denis_pjump.avi",
+      "persona": "denis",
+      "clase": "pjump",
+      "split": "train",
+      "sha256": "53921c66d62d3ed4e9316cf4a77e5475999d47bd1926adc77d8e20f8dafc4f4d"
+    },
+    {
+      "id": "eli_pjump",
+      "archivo": "videos/eli_pjump.avi",
+      "persona": "eli",
+      "clase": "pjump",
+      "split": "train",
+      "sha256": "9f4d7ccfb8ba1ad4b6893d83ae7ad2fc03dadba23b2f5691418a3b8982e4c057"
+    },
+    {
+      "id": "ido_pjump",
+      "archivo": "videos/ido_pjump.avi",
+      "persona": "ido",
+      "clase": "pjump",
+      "split": "train",
+      "sha256": "43cb64eba65219b67465bf96bc9bd78112fff6a8eb6e412e8ac464328eb26420"
+    },
+    {
+      "id": "ira_pjump",
+      "archivo": "videos/ira_pjump.avi",
+      "persona": "ira",
+      "clase": "pjump",
+      "split": "train",
+      "sha256": "6d058e8ab1ce83474c17764c031df3218fdfa1ea8a68b40f8c54a2b8fea9a779"
+    },
+    {
+      "id": "lena_pjump",
+      "archivo": "videos/lena_pjump.avi",
+      "persona": "lena",
+      "clase": "pjump",
+      "split": "val",
+      "sha256": "8f22ab41a246329215a19073e35f67198adb456270f94fc5ad4df95d339ef920"
+    },
+    {
+      "id": "lyova_pjump",
+      "archivo": "videos/lyova_pjump.avi",
+      "persona": "lyova",
+      "clase": "pjump",
+      "split": "val",
+      "sha256": "870e9c77a6f128e2f49c2544c605cf00aa11aa15f6541cd618ab2f8263289d99"
+    },
+    {
+      "id": "moshe_pjump",
+      "archivo": "videos/moshe_pjump.avi",
+      "persona": "moshe",
+      "clase": "pjump",
+      "split": "test",
+      "sha256": "6f187e7542cffe7a50433efa562d9ab121a775aa9f8eb28705dbf7eb2495f1d2"
+    },
+    {
+      "id": "shahar_pjump",
+      "archivo": "videos/shahar_pjump.avi",
+      "persona": "shahar",
+      "clase": "pjump",
+      "split": "test",
+      "sha256": "d8aef663404821295f9f4db1709f44542dd33aa0d1170f0e53fb2d43858d1527"
+    },
+    {
+      "id": "daria_run",
+      "archivo": "videos/daria_run.avi",
+      "persona": "daria",
+      "clase": "run",
+      "split": "train",
+      "sha256": "e9958bccbdca9e34eb96a59e236e7e1bb6b7e06f4eac187326913a4a4bb44822"
+    },
+    {
+      "id": "denis_run",
+      "archivo": "videos/denis_run.avi",
+      "persona": "denis",
+      "clase": "run",
+      "split": "train",
+      "sha256": "b2c56d8f530eb967b695b153a459b1c178516a66247651ffc52ec32023ff14e1"
+    },
+    {
+      "id": "eli_run",
+      "archivo": "videos/eli_run.avi",
+      "persona": "eli",
+      "clase": "run",
+      "split": "train",
+      "sha256": "655aecd950beaa3b8cb8b7b09ab8078b1f2cd317a8b39177602311d91714513f"
+    },
+    {
+      "id": "ido_run",
+      "archivo": "videos/ido_run.avi",
+      "persona": "ido",
+      "clase": "run",
+      "split": "train",
+      "sha256": "49ed41f23ab427b54b11a7b2962254d8813cebdb2398c7b2afb4b6905e7a653e"
+    },
+    {
+      "id": "ira_run",
+      "archivo": "videos/ira_run.avi",
+      "persona": "ira",
+      "clase": "run",
+      "split": "train",
+      "sha256": "e645773526ab618fec7de061e11aa8f4fdfd4b56b8bfb69c33e32c6c7b5280b6"
+    },
+    {
+      "id": "lena_run1",
+      "archivo": "videos/lena_run1.avi",
+      "persona": "lena",
+      "clase": "run",
+      "split": "val",
+      "sha256": "decbf8b4a448deafad74b66b09dc5c41bdc31aafae1087b7d9233318c2ded04c"
+    },
+    {
+      "id": "lena_run2",
+      "archivo": "videos/lena_run2.avi",
+      "persona": "lena",
+      "clase": "run",
+      "split": "val",
+      "sha256": "a6c43eaa95956c2b7c3b1765654e7db4966dd75004d3f83456145033c2e63a2e"
+    },
+    {
+      "id": "lyova_run",
+      "archivo": "videos/lyova_run.avi",
+      "persona": "lyova",
+      "clase": "run",
+      "split": "val",
+      "sha256": "d77e43fd6ba5ca3b5d3fd4b78f365c538a8e35b426932b84f77eef39e3110cac"
+    },
+    {
+      "id": "moshe_run",
+      "archivo": "videos/moshe_run.avi",
+      "persona": "moshe",
+      "clase": "run",
+      "split": "test",
+      "sha256": "fe561e578876f54de4b2a2af7eb8e8d9bbf0dc31b6b993b6e035ab5be01333e4"
+    },
+    {
+      "id": "shahar_run",
+      "archivo": "videos/shahar_run.avi",
+      "persona": "shahar",
+      "clase": "run",
+      "split": "test",
+      "sha256": "1828d393da7a78d0e7967d8339a95c1453ced5097fe9ad55d0d58dbd2a0173f0"
+    },
+    {
+      "id": "daria_walk",
+      "archivo": "videos/daria_walk.avi",
+      "persona": "daria",
+      "clase": "walk",
+      "split": "train",
+      "sha256": "009fce023da7e907f6de97bc561e9cd7fb74117fa8f7aa11c8c00a30ec6d18dd"
+    },
+    {
+      "id": "denis_walk",
+      "archivo": "videos/denis_walk.avi",
+      "persona": "denis",
+      "clase": "walk",
+      "split": "train",
+      "sha256": "7b579dea02059bdb28bc338770cf99df7d77303488cd8fec4a82b3a429aa1ca5"
+    },
+    {
+      "id": "eli_walk",
+      "archivo": "videos/eli_walk.avi",
+      "persona": "eli",
+      "clase": "walk",
+      "split": "train",
+      "sha256": "929a9231e7d28809ecb8531f7c3b36bbbef919bcb6caaa165ec494f7d5404bcc"
+    },
+    {
+      "id": "ido_walk",
+      "archivo": "videos/ido_walk.avi",
+      "persona": "ido",
+      "clase": "walk",
+      "split": "train",
+      "sha256": "8bafe100e4e7032a04fbf51443181dbe2c37e8363b96531e9763d44bc003f954"
+    },
+    {
+      "id": "ira_walk",
+      "archivo": "videos/ira_walk.avi",
+      "persona": "ira",
+      "clase": "walk",
+      "split": "train",
+      "sha256": "927676196a368cbaa4d7ea52a30a72ba30c58c676ca924fe0468596c085f12b5"
+    },
+    {
+      "id": "lena_walk1",
+      "archivo": "videos/lena_walk1.avi",
+      "persona": "lena",
+      "clase": "walk",
+      "split": "val",
+      "sha256": "b8221bdf307e0f17aaee68a50308f96e52f36085ed531735c2940eea2a6694bd"
+    },
+    {
+      "id": "lena_walk2",
+      "archivo": "videos/lena_walk2.avi",
+      "persona": "lena",
+      "clase": "walk",
+      "split": "val",
+      "sha256": "89f6e3c5b984809b4e97f5e84eb9bd52a6277c5da0c15c022e744a236b1f4dc0"
+    },
+    {
+      "id": "lyova_walk",
+      "archivo": "videos/lyova_walk.avi",
+      "persona": "lyova",
+      "clase": "walk",
+      "split": "val",
+      "sha256": "b2eddf6508d583da3ad061a975654d972a0660b57670c0e3484a76b4550fb25f"
+    },
+    {
+      "id": "moshe_walk",
+      "archivo": "videos/moshe_walk.avi",
+      "persona": "moshe",
+      "clase": "walk",
+      "split": "test",
+      "sha256": "1503f99b5a5ef59b4a87478c128342c8a5d6c5ee457c60959cf393a908d04d4d"
+    },
+    {
+      "id": "shahar_walk",
+      "archivo": "videos/shahar_walk.avi",
+      "persona": "shahar",
+      "clase": "walk",
+      "split": "test",
+      "sha256": "12a3b6855dadff4ebe43e37d0f625cf00f3f77f0e30e1ced1f7bd19520851066"
+    },
+    {
+      "id": "daria_wave1",
+      "archivo": "videos/daria_wave1.avi",
+      "persona": "daria",
+      "clase": "wave1",
+      "split": "train",
+      "sha256": "8994b436b5ed40d3c618dee35c4aa07573205433c4a0cbea07c05ff39335228c"
+    },
+    {
+      "id": "denis_wave1",
+      "archivo": "videos/denis_wave1.avi",
+      "persona": "denis",
+      "clase": "wave1",
+      "split": "train",
+      "sha256": "8d59dd55bdb6dfe48012083831a545f79a89a5be3419561584b8c22faa557fca"
+    },
+    {
+      "id": "eli_wave1",
+      "archivo": "videos/eli_wave1.avi",
+      "persona": "eli",
+      "clase": "wave1",
+      "split": "train",
+      "sha256": "4e9671b549dc4c1729d0899bb11e1152504a3707a9b55993c921434e94c4891d"
+    },
+    {
+      "id": "ido_wave1",
+      "archivo": "videos/ido_wave1.avi",
+      "persona": "ido",
+      "clase": "wave1",
+      "split": "train",
+      "sha256": "aad0e50720fb0bdc5c8696a9fd88547d37adaeeba06a7e938612af47263b92f5"
+    },
+    {
+      "id": "ira_wave1",
+      "archivo": "videos/ira_wave1.avi",
+      "persona": "ira",
+      "clase": "wave1",
+      "split": "train",
+      "sha256": "691eb174b1b1d10f1b80f26f960f6af62f9700af2ce5370c8192a8b433a3128c"
+    },
+    {
+      "id": "lena_wave1",
+      "archivo": "videos/lena_wave1.avi",
+      "persona": "lena",
+      "clase": "wave1",
+      "split": "val",
+      "sha256": "87527f851512f045362518fa29737bdbc3e99546aa5715821bef147bf58dd04e"
+    },
+    {
+      "id": "lyova_wave1",
+      "archivo": "videos/lyova_wave1.avi",
+      "persona": "lyova",
+      "clase": "wave1",
+      "split": "val",
+      "sha256": "456ad7f04ac711cfb8d457f87e8e3a23eaff2b154df8da59f30f4f4260cb81bc"
+    },
+    {
+      "id": "moshe_wave1",
+      "archivo": "videos/moshe_wave1.avi",
+      "persona": "moshe",
+      "clase": "wave1",
+      "split": "test",
+      "sha256": "65bdf504c0f6c5635e5ee7e23a99f3ba200b3740c6ca5ca8267ac38321c44cba"
+    },
+    {
+      "id": "shahar_wave1",
+      "archivo": "videos/shahar_wave1.avi",
+      "persona": "shahar",
+      "clase": "wave1",
+      "split": "test",
+      "sha256": "ef935301020e30a038c1f7dcc21228d13ff594f71cd35ed6132e264faad5db6f"
+    },
+    {
+      "id": "daria_wave2",
+      "archivo": "videos/daria_wave2.avi",
+      "persona": "daria",
+      "clase": "wave2",
+      "split": "train",
+      "sha256": "0959a57805d464788a28e1320c424316e266260a35a29b5361e21351397760be"
+    },
+    {
+      "id": "denis_wave2",
+      "archivo": "videos/denis_wave2.avi",
+      "persona": "denis",
+      "clase": "wave2",
+      "split": "train",
+      "sha256": "7ea0b45615974672204ed8413a039d95fc38c2e48ccff033e2db23c0f37f6bd3"
+    },
+    {
+      "id": "eli_wave2",
+      "archivo": "videos/eli_wave2.avi",
+      "persona": "eli",
+      "clase": "wave2",
+      "split": "train",
+      "sha256": "2fe6c68f656e294a9f767705919acdd4cb5cfcd63946206df91bb506106ea7ee"
+    },
+    {
+      "id": "ido_wave2",
+      "archivo": "videos/ido_wave2.avi",
+      "persona": "ido",
+      "clase": "wave2",
+      "split": "train",
+      "sha256": "111d3975dce08a6310d8edcc33d2356a479a7931dd8abc18dfb76718f37d67e0"
+    },
+    {
+      "id": "ira_wave2",
+      "archivo": "videos/ira_wave2.avi",
+      "persona": "ira",
+      "clase": "wave2",
+      "split": "train",
+      "sha256": "aed716dafc2c68ae6cf19199856af41ab4c93a1134f7502d20747dce0bec4cfc"
+    },
+    {
+      "id": "lena_wave2",
+      "archivo": "videos/lena_wave2.avi",
+      "persona": "lena",
+      "clase": "wave2",
+      "split": "val",
+      "sha256": "aa97f5e219139d6d124035bde6235da94424e0e6b9cbf3bb92a0a3b23ee05343"
+    },
+    {
+      "id": "lyova_wave2",
+      "archivo": "videos/lyova_wave2.avi",
+      "persona": "lyova",
+      "clase": "wave2",
+      "split": "val",
+      "sha256": "f98c062e9ba7e76dc3dfaf8b0f148e86f5be3a94981e2eba1a80b699ff1432d7"
+    },
+    {
+      "id": "moshe_wave2",
+      "archivo": "videos/moshe_wave2.avi",
+      "persona": "moshe",
+      "clase": "wave2",
+      "split": "test",
+      "sha256": "4fdbc1d0800373eea603c3981b1e6b041888f941f56a6389cfb39e499a1dcfc2"
+    },
+    {
+      "id": "shahar_wave2",
+      "archivo": "videos/shahar_wave2.avi",
+      "persona": "shahar",
+      "clase": "wave2",
+      "split": "test",
+      "sha256": "f2127962c89b28761b0df29f8dd37f9c4dd83f5f391b07bcc00d68cb3541b954"
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+[
+  {
+    "model": "extractor",
+    "probe": "Alexandra_Stevenson_0001",
+    "rank": 2,
+    "top": [
+      [
+        "John_Stockton_0001",
+        0.5111557841300964,
+        false
+      ],
+      [
+        "Alexandra_Stevenson_0002",
+        0.4959869682788849,
+        true
+      ],
+      [
+        "Jan-Michael_Gambill_0001",
+        0.4066087603569031,
+        false
+      ],
+      [
+        "Martin_Verkerk_0003",
+        0.36724454164505005,
+        false
+      ],
+      [
+        "Byron_Scott_0001",
+        0.363248735666275,
+        false
+      ]
+    ]
+  },
+  {
+    "model": "extractor",
+    "probe": "Albrecht_Mentz_0002",
+    "rank": 30,
+    "top": [
+      [
+        "Chris_Bell_0002",
+        0.4222336411476135,
+        false
+      ],
+      [
+        "Nasser_al-Kidwa_0002",
+        0.3928719758987427,
+        false
+      ],
+      [
+        "Don_Siegelman_0003",
+        0.34393447637557983,
+        false
+      ],
+      [
+        "Ben_Glisan_0002",
+        0.3363834321498871,
+        false
+      ],
+      [
+        "Robert_Bullock_0002",
+        0.33182796835899353,
+        false
+      ]
+    ]
+  },
+  {
+    "model": "extractor",
+    "probe": "Al_Pacino_0003",
+    "rank": 65,
+    "top": [
+      [
+        "Prince_Edward_0002",
+        0.5760633945465088,
+        false
+      ],
+      [
+        "Hermann_Maier_0001",
+        0.5648928880691528,
+        false
+      ],
+      [
+        "Hal_Sutton_0001",
+        0.524450421333313,
+        false
+      ],
+      [
+        "Roberto_Marinho_0001",
+        0.49593257904052734,
+        false
+      ],
+      [
+        "Mike_Scioscia_0002",
+        0.47670918703079224,
+        false
+      ]
+    ]
+  },
+  {
+    "model": "extractor",
+    "probe": "Arnold_Schwarzenegger_0010",
+    "rank": 24,
+    "top": [
+      [
+        "Richard_Crenna_0002",
+        0.5342406034469604,
+        false
+      ],
+      [
+        "Ronaldo_Luis_Nazario_de_Lima_0003",
+        0.5035350322723389,
+        false
+      ],
+      [
+        "Peter_Costello_0002",
+        0.4408474862575531,
+        false
+      ],
+      [
+        "John_Wolf_0001",
+        0.41444307565689087,
+        false
+      ],
+      [
+        "Anthony_LaPaglia_0002",
+        0.4112354516983032,
+        false
+      ]
+    ]
+  },
+  {
+    "model": "triplet",
+    "probe": "Alexandra_Stevenson_0001",
+    "rank": 1,
+    "top": [
+      [
+        "Alexandra_Stevenson_0002",
+        0.7374975085258484,
+        true
+      ],
+      [
+        "Neri_Marcore_0002",
+        0.6803379654884338,
+        false
+      ],
+      [
+        "Guy_Hemmings_0001",
+        0.5974161624908447,
+        false
+      ],
+      [
+        "Steve_Lavin_0002",
+        0.5967594385147095,
+        false
+      ],
+      [
+        "Tony_Parker_0002",
+        0.5894178748130798,
+        false
+      ]
+    ]
+  },
+  {
+    "model": "triplet",
+    "probe": "Albrecht_Mentz_0002",
+    "rank": 1,
+    "top": [
+      [
+        "Albrecht_Mentz_0001",
+        0.6346724033355713,
+        true
+      ],
+      [
+        "Arye_Mekel_0002",
+        0.6271171569824219,
+        false
+      ],
+      [
+        "David_Trimble_0005",
+        0.6211785078048706,
+        false
+      ],
+      [
+        "Rick_Carlisle_0002",
+        0.563437283039093,
+        false
+      ],
+      [
+        "Chris_Bell_0002",
+        0.5454859733581543,
+        false
+      ]
+    ]
+  },
+  {
+    "model": "triplet",
+    "probe": "Al_Pacino_0003",
+    "rank": 39,
+    "top": [
+      [
+        "Don_Nickles_0002",
+        0.720384955406189,
+        false
+      ],
+      [
+        "Mel_Gibson_0001",
+        0.6874411702156067,
+        false
+      ],
+      [
+        "Hermann_Maier_0001",
+        0.6829804182052612,
+        false
+      ],
+      [
+        "Prince_Edward_0002",
+        0.6788901090621948,
+        false
+      ],
+      [
+        "Peter_Costello_0002",
+        0.6761869788169861,
+        false
+      ]
+    ]
+  },
+  {
+    "model": "triplet",
+    "probe": "Arnold_Schwarzenegger_0010",
+    "rank": 1,
+    "top": [
+      [
+        "Arnold_Schwarzenegger_0004",
+        0.7261627912521362,
+        true
+      ],
+      [
+        "Matthew_Perry_0002",
+        0.7166025638580322,
+        false
+      ],
+      [
+        "Norm_Coleman_0003",
+        0.6850380897521973,
+        false
+      ],
+      [
+        "Mel_Gibson_0001",
+        0.6768782138824463,
+        false
+      ],
+      [
+        "Yu_Shyi-kun_0001",
+        0.6449935436248779,
+        false
+      ]
+    ]
+  },
+  {
+    "model": "arcface",
+    "probe": "Alexandra_Stevenson_0001",
+    "rank": 1,
+    "top": [
+      [
+        "Alexandra_Stevenson_0002",
+        0.46631884574890137,
+        true
+      ],
+      [
+        "Jan-Michael_Gambill_0001",
+        0.286265105009079,
+        false
+      ],
+      [
+        "Steve_Lavin_0002",
+        0.2782284617424011,
+        false
+      ],
+      [
+        "Rogerio_Romero_0002",
+        0.2774917483329773,
+        false
+      ],
+      [
+        "Jake_Gyllenhaal_0001",
+        0.2644221782684326,
+        false
+      ]
+    ]
+  },
+  {
+    "model": "arcface",
+    "probe": "Albrecht_Mentz_0002",
+    "rank": 1,
+    "top": [
+      [
+        "Albrecht_Mentz_0001",
+        0.38578617572784424,
+        true
+      ],
+      [
+        "David_Trimble_0005",
+        0.3091374635696411,
+        false
+      ],
+      [
+        "Gene_Robinson_0005",
+        0.3044443130493164,
+        false
+      ],
+      [
+        "Cesar_Gaviria_0001",
+        0.29646456241607666,
+        false
+      ],
+      [
+        "Robert_Blackwill_0002",
+        0.29283225536346436,
+        false
+      ]
+    ]
+  },
+  {
+    "model": "arcface",
+    "probe": "Al_Pacino_0003",
+    "rank": 47,
+    "top": [
+      [
+        "Hermann_Maier_0001",
+        0.3436099588871002,
+        false
+      ],
+      [
+        "Don_Nickles_0002",
+        0.3305198550224304,
+        false
+      ],
+      [
+        "Elizabeth_Smart_0004",
+        0.30904722213745117,
+        false
+      ],
+      [
+        "Ranil_Wickremasinghe_0001",
+        0.2729177474975586,
+        false
+      ],
+      [
+        "Edmund_Stoiber_0001",
+        0.2651313245296478,
+        false
+      ]
+    ]
+  },
+  {
+    "model": "arcface",
+    "probe": "Arnold_Schwarzenegger_0010",
+    "rank": 66,
+    "top": [
+      [
+        "Mel_Gibson_0001",
+        0.3207045793533325,
+        false
+      ],
+      [
+        "Yu_Shyi-kun_0001",
+        0.31794947385787964,
+        false
+      ],
+      [
+        "Elijah_Wood_0001",
+        0.301237553358078,
+        false
+      ],
+      [
+        "Fernando_Gonzalez_0004",
+        0.29858630895614624,
+        false
+      ],
+      [
+        "Hermann_Maier_0001",
+        0.28372129797935486,
+        false
+      ]
+    ]
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "bend": {
+    "url": "https://www.wisdom.weizmann.ac.il/~vision/VideoAnalysis/Demos/SpaceTimeActions/DB/bend.zip",
+    "bytes": 36569471,
+    "sha256": "d05d52559a7074492f5b47d2846e86843393eb14633a9899a4aa98ab6430565a"
+  },
+  "jack": {
+    "url": "https://www.wisdom.weizmann.ac.il/~vision/VideoAnalysis/Demos/SpaceTimeActions/DB/jack.zip",
+    "bytes": 42468832,
+    "sha256": "1da7e81a773b934c712430af160be44501fd84bdb1a19c230c97c289de160702"
+  },
+  "jump": {
+    "url": "https://www.wisdom.weizmann.ac.il/~vision/VideoAnalysis/Demos/SpaceTimeActions/DB/jump.zip",
+    "bytes": 26280389,
+    "sha256": "a5d62985c16809b5c7ebb3f05ca76d7fa0a46b76620500d8b6eaa552c094a21a"
+  },
+  "pjump": {
+    "url": "https://www.wisdom.weizmann.ac.il/~vision/VideoAnalysis/Demos/SpaceTimeActions/DB/pjump.zip",
+    "bytes": 31035069,
+    "sha256": "e930b040ebf5eea73733264b717599f7223db6a783f3ba251acfbc60a678029e"
+  },
+  "run": {
+    "url": "https://www.wisdom.weizmann.ac.il/~vision/VideoAnalysis/Demos/SpaceTimeActions/DB/run.zip",
+    "bytes": 30591544,
+    "sha256": "6c5ba8b985f85d7620f96eabb8b804eb6e24a9f13f61f4d2c5141a271a0c6d7e"
+  },
+  "walk": {
+    "url": "https://www.wisdom.weizmann.ac.il/~vision/VideoAnalysis/Demos/SpaceTimeActions/DB/walk.zip",
+    "bytes": 51996002,
+    "sha256": "505c96b1a59946773401a9172bbce214d468d9fc5688c361b4e81120dd9a0705"
+  },
+  "wave1": {
+    "url": "https://www.wisdom.weizmann.ac.il/~vision/VideoAnalysis/Demos/SpaceTimeActions/DB/wave1.zip",
+    "bytes": 37395319,
+    "sha256": "d3304e166ea327da3861fb3e23960af1766e30ba669c1730dd4661d63b64600c"
+  },
+  "wave2": {
+    "url": "https://www.wisdom.weizmann.ac.il/~vision/VideoAnalysis/Demos/SpaceTimeActions/DB/wave2.zip",
+    "bytes": 36137271,
+    "sha256": "f824c5150cfb728e8289e08b8d24219819795405e82bcc1311b0dfa98f97b60d"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "split": "test",
+  "umbral": 15,
+  "tau": 31,
+  "frames": 32,
+  "clasificador": "SVC RBF C=10 gamma=scale",
+  "descriptor": "32x32 L2",
+  "manifest_sha256": "e0a630b6f3717fcf884e83c6c23d6351f0e9b971f7ae5d44793be52aac39023f"
+}

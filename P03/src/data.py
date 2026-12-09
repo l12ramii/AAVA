@@ -226,9 +226,18 @@ class PKSampler:
 
     def __iter__(self):
         for _ in range(self.batches):
-            # TODO T0_SAMPLER: Elige P identidades distintas y K índices distintos de cada una con torch.randperm(..., generator=self.generator) y haz yield de la lista de P*K índices agrupados por identidad.
-            raise NotImplementedError("T0_SAMPLER: Elige P identidades distintas y K índices distintos de cada una con torch.randperm(..., generator=self.generator) y haz yield de la lista de P*K índices agrupados por identidad.")
-
+            # TODO T0_SAMPLER: Elige P identidades distintas y K índices distintos 
+            # de cada una con torch.randperm(..., generator=self.generator) 
+            # y haz yield de la lista de P*K índices agrupados por identidad.
+            clases = torch.randperm(len(self.classes), generator=self.generator)[:self.p]
+            identidades = [self.classes[i] for i in clases]
+            batch = []
+            for i in identidades:
+                indices = self.by_class[i]
+                imagenes = torch.randperm(len(indices), generator=self.generator)[:self.k]
+                for j in imagenes:
+                    batch.append(indices[j])                
+            yield batch
 
 # ---------------------------------------------------------------------------------------------
 # Características precalculadas

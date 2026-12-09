@@ -58,7 +58,9 @@ def fmr_fnmr(scores, same, tau):
     """
     scores, same = _check(scores, same)
     # TODO T4_RATES: Calcula fmr y fnmr como dice el docstring y devuélvelos como float.
-    raise NotImplementedError("T4_RATES: Calcula fmr y fnmr como dice el docstring y devuélvelos como float.")
+    fmr = np.mean(scores[~same] >= tau)
+    fnmr = np.mean(scores[same] < tau)
+    return float(fmr), float(fnmr)
 
 
 # ---------------------------------------------------------------------------------------------
@@ -104,7 +106,8 @@ def probe_rank(scores, correct):
     """
     scores = torch.as_tensor(scores, dtype=torch.float64)
     # TODO T5_RANK: Cuenta las personas incorrectas con score >= el de la correcta y suma 1. Devuelve un int.
-    raise NotImplementedError("T5_RANK: Cuenta las personas incorrectas con score >= el de la correcta y suma 1. Devuelve un int.")
+    rango  = (scores >= scores[correct]).count_nonzero()
+    return rango.item()
 
 
 # ---------------------------------------------------------------------------------------------

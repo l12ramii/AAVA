@@ -1,2 +1,11 @@
 *.jpg
 *.png
+*/datos/*
+*/data/*
+*/__pycache__/*
+*/.vscode/*
+P03/src/__pycache__/*
+*.zip
+P03/tests/__pycache__/test_contracts.cpython-313-pytest-8.4.2.pyc
+P03/tests/__pycache__/test_pipeline.cpython-313-pytest-8.4.2.pyc
+*.pyc

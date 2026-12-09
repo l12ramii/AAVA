@@ -1,0 +1,42 @@
+{
+  "loss": "arcface",
+  "features": "/home/aramos03/Escritorio/AAVA/P03/features/dinov2_vits14_224.pt",
+  "manifest": "/home/aramos03/Escritorio/AAVA/P03/splits/default.json",
+  "out": "/home/aramos03/Escritorio/AAVA/P03/results/arcface",
+  "margin": 0.2,
+  "scale": 16.0,
+  "arc_margin": 0.5,
+  "embedding_dim": 128,
+  "hidden": 512,
+  "p": 16,
+  "k": 4,
+  "epochs": 40,
+  "lr": 0.001,
+  "weight_decay": 0.0005,
+  "seed": 2026,
+  "overwrite": true,
+  "in_dim": 384,
+  "num_classes": 427,
+  "train_images": 3932,
+  "extractor": {
+    "backbone": "dinov2_vits14",
+    "size": 224,
+    "crop_box": [
+      62,
+      70,
+      187,
+      195
+    ],
+    "pretrained": true,
+    "dim": 384,
+    "device": "cuda",
+    "torch": "2.7.1+cu126",
+    "torchvision": "0.22.1+cu126",
+    "seconds": 35.21540971499962
+  },
+  "python": "3.13.15",
+  "torch": "2.7.1+cu126",
+  "training_code_sha256": "cc5e2acdd231aea72d877dcc5817543e0b289a6c43825d2ae04ce15b915ca8c6",
+  "trainable_parameters": 318720,
+  "head_parameters": 264064
+}

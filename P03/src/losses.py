@@ -22,7 +22,10 @@ def squared_distances(embeddings):
     Pista: torch.cdist(x, y) devuelve la distancia (sin elevar al cuadrado) entre cada fila de x y cada fila de y.
     """
     # TODO T1_DIST: Devuelve la tabla D de distancias AL CUADRADO (puedes usar torch.cdist y elevar al cuadrado).
-    raise NotImplementedError("T1_DIST: Devuelve la tabla D de distancias AL CUADRADO (puedes usar torch.cdist y elevar al cuadrado).")
+    # Recibe: tensor N×E (una fila por foto).
+    # Devuelve: tensor N×N con D[i, j] = ‖f_i − f_j‖² 
+    # (distancia al cuadrado, como en FaceNet). La diagonal es 0.
+    return torch.cdist(embeddings, embeddings) ** 2
 
 
 def triplet_loss(embeddings, labels, margin=0.2):
@@ -50,8 +53,30 @@ def triplet_loss(embeddings, labels, margin=0.2):
     """
     distances = squared_distances(embeddings)
     # TODO T2_HARD: Sigue los pasos del docstring: bucle sobre las anclas, positivo más lejano, negativo más cercano, ℓ, media y fracción activa.
-    raise NotImplementedError("T2_HARD: Sigue los pasos del docstring: bucle sobre las anclas, positivo más lejano, negativo más cercano, ℓ, media y fracción activa.")
+    # ℓ = max(0, d²(a, p) − d²(a, n) + margin)
+    N = len(embeddings)
+    losses = []
+    for a in range(N):
+        pos = (labels == labels[a])
+        pos[a] = False
+        neg = (labels != labels[a])
+        if not neg.any() or not pos.any():
+            continue
+        d_pos = distances[a][pos].max()
+        d_neg = distances[a][neg].min()
 
+        loss_a = torch.clamp(d_pos - d_neg + margin, min=0)
+        losses.append(loss_a)
+    if len(losses) == 0:
+        raise ValueError("No hay ancla válida. \n")
+    losses_tensor = torch.stack(losses)
+    loss = losses_tensor.mean()
+    activa = 0
+    for l in losses_tensor:
+        if l > 0.0:
+            activa+=1
+    fraccion_activas = activa / len(losses)
+    return (loss, {"active": float(fraccion_activas)})
 
 class ArcFaceHead(nn.Module):
     """T3: clasificador con margen angular aditivo (ArcFace).
@@ -93,5 +118,26 @@ class ArcFaceHead(nn.Module):
         cos = self.cosine(embeddings)
         if labels is None:
             return self.scale * cos
-        # TODO T3_ARCFACE: Sigue los pasos del docstring de forward: copia de cos, bucle sobre las fotos cambiando solo la columna de la persona correcta, y multiplica por s.
-        raise NotImplementedError("T3_ARCFACE: Sigue los pasos del docstring de forward: copia de cos, bucle sobre las fotos cambiando solo la columna de la persona correcta, y multiplica por s.")
+        # TODO T3_ARCFACE: Sigue los pasos del docstring de forward: 
+        # copia de cos, bucle sobre las fotos cambiando solo la columna de la 
+        # persona correcta, y multiplica por s.
+        # Recibe: embeddings B×E y la persona correcta c de cada foto (o None).
+        # Devuelve: logits B×C. En cada fila, s·cos θ_j en todas las columnas 
+        # salvo en la de c, donde va s·cos(θ_c + m). 
+        # Si θ_c + m > π (equivale a cos θ_c ≤ cos(π − m)) se usa s·(cos θ_c − m·sin m).
+        # labels=None devuelve s·cos θ_j en todas (resuelto).
+        logits = cos.clone()
+        cos_m = math.cos(self.margin)
+        sin_m = math.sin(self.margin)
+        umbral = math.cos(math.pi - self.margin)
+        B = len(embeddings)
+        for i in range(B):
+            c = labels[i]
+            cos_c = cos[i,c]
+            sin_c = torch.sqrt(torch.clamp(1.0 - cos_c ** 2, min=0.0))
+            if cos_c > umbral:
+                logits[i,c] = cos_c * cos_m - sin_c * sin_m
+            else:
+                logits[i,c] = cos_c - self.margin * sin_m
+        return self.scale * logits
+        

@@ -1,0 +1,26 @@
+{
+  "origen": "Entrenamiento propio con entrenar.py y componentes.py docente",
+  "datos": "Fashion-MNIST, train oficial; 1000 imágenes por clase; semilla de partición 2026",
+  "licencia_datos": "MIT, https://github.com/zalandoresearch/fashion-mnist/blob/master/LICENSE",
+  "comando": "python entrenar.py --pasos 8000 --temprano 100 --batch 32 --salida entrenamiento8000 --datos datos",
+  "resumen": {
+    "pasos": 8000,
+    "segundos": 389.4929018999974,
+    "device": "cpu",
+    "torch": "2.15.0+cpu",
+    "parametros": 141873,
+    "nota": "Entrenamiento desde cero; no hay selección de checkpoint por validación."
+  },
+  "sha256": {
+    "final.pt": "f224c2a9cb56a314b998f8a514e84746d9c832f249bc39a2d423779d67a1f60a",
+    "temprano.pt": "1b542087412770eaec6933f9f52feb660158eab16e1fd6df7c9b767ba49932d1"
+  },
+  "archivos_fuente_sha256": {
+    "componentes.py": "71d55dc20e52d37a3cff674f28ee5592495652172a13564e85221e2eb0f55015",
+    "modelo.py": "229499abaef4d711bfcdc76fea1579eabe30fa4297d557483db1c234c0c44191",
+    "entrenar.py": "befaccd2a00936b404bafebbbc81932756743ea79ae629fe111c995b09357466",
+    "preparar_datos.py": "02e9d44b107a3c0bf1688b6f05393aa17e3972d6121853eb634a5fc24ece9fe7"
+  },
+  "desarrollo": "Se realizó un piloto de 2500 pasos para revisar la viabilidad visual. La distribución final usa 100 y 8000 pasos de una nueva ejecución con la misma semilla; no se eligió un checkpoint intermedio por métricas de validación.",
+  "codigo_historico": "Los hashes archivos_fuente_sha256 corresponden a la versión utilizada para entrenar estos pesos Fashion-MNIST. El archivo codigo_entrenamiento_original.zip se conserva solo en la distribución del profesor; el soporte actual añade Quick Draw."
+}
